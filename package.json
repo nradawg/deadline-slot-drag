@@ -1,0 +1,22 @@
+{
+  "name": "deadline-slot-drag",
+  "version": "0.1.0",
+  "description": "Per-case deadlines over a bounded worker pool: the budget starts when a slot is granted, queue wait and service time are charged separately, and capacity still held by abandoned work is measured instead of assumed released.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["deadline", "timeout", "concurrency", "scheduler", "latency", "benchmark", "eval"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/deadline-slot-drag.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
